@@ -58,3 +58,36 @@ ssh -i "linux.pem" ec2-user@172.31.35.141
 chmod 400 linux1.pem
 ls
 sudo su -
+sudo yum install git -y
+git --version
+git init
+ls -ls
+ls -la
+git status
+git add file.sh
+git add.
+git add .
+git status
+git add file.sh
+git commit -m "first commit"
+git init
+ls -la
+git status
+git log
+git show 9671e708a9256c
+git remote add origin https://github.com/satya-git0/sample-web.git
+git remote -v
+git pull origin main
+git push origin main
+git push origin master
+git branch
+git log
+git pull origin master
+cat file.sh
+git status
+git add files.sh
+git push origin master
+ls
+cd
+cd git
+exit
